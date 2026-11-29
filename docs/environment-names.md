@@ -268,7 +268,11 @@ reports the setting's own value, does not count as logging.
 | `TF_COOP_SPLIT` | release, tool, test | other |
 | `TF_COST_KEY_TRACE` | release, tool, test | logs |
 | `TF_CUDA_CARVEOUT` | release, tool, test | other |
+| `TF_CUDA_CARVEOUT_KEY` | release, tool, test | other |
+| `TF_CUDA_CARVEOUT_KEY_FILE` | release, tool, test | loads |
 | `TF_CUDA_CARVEOUT_MIB` | release, tool, test | other |
+| `TF_CUDA_CARVEOUT_SOCKET` | release, tool, test | loads |
+| `TF_CUDA_CARVEOUT_SOURCE` | release, tool, test | other |
 | `TF_CUDA_DEVICE` | release, tool, test | other |
 | `TF_CUDA_MEMORY_RECEIPTS` | release, tool, test | logs |
 | `TF_CUDA_POOL_AFTER_WARMUP` | release, tool, test | other |
@@ -719,9 +723,9 @@ reports the setting's own value, does not count as logging.
 | `TF_QWEN_KV_SHARE` | release, tool, test | other |
 | `TF_QWEN_KV_SNAPSHOT_GPU` | release, tool, test | other |
 | `TF_QWEN_PDL` | release, tool, test | other |
+| `TF_QWEN_POOL_LOG` | release, tool, test | logs |
 | `TF_QWEN_PROMPT_SPLITK` | release, tool, test | other |
 | `TF_QWEN_PROMPT_SPLITK_VERIFY` | release, tool, test | other |
-| `TF_QWEN_POOL_LOG` | release, tool, test | logs |
 | `TF_QWEN_REQUEST_STARTS` | release, tool, test | other |
 | `TF_RANK_SECRET_FILE` | release, tool, test | loads |
 | `TF_ROCE` | release, tool, test | other |
